@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+state.json
+leftover_plan.md
+.env
