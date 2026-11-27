@@ -7,6 +7,9 @@ A personal holiday agent built for Fly.io Hacksgiving that tracks remaining meal
 - **Deterministic Rationing & Forecasts:** Calculates per-sitting consumption and generates next-sitting meal and pie-protection advice in `~/data/leftover_plan.md`.
 - **Box Connector Sync:** Creates or updates `Leftover_and_Pie_Plan.md` through the Sprites gateway without embedding Box credentials in the Sprite.
 
+## Video Recording
+- **🎬 Video Demonstration:** [Watch the Technical Walkthrough](https://youtu.be/KsPfr2Wq9bk)
+
 ## Usage
 ```bash
 python3 ~/data/allocator.py
